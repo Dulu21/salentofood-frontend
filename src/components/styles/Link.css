@@ -1,0 +1,6 @@
+.link_option{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+

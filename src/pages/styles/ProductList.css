@@ -1,0 +1,67 @@
+/* ProductList.css */
+.product-list {
+    display: grid; /* Usa il layout a griglia */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Crea colonne flessibili */
+    gap: 20px; /* Spaziatura tra i prodotti */
+    padding: 20px; /* Spaziatura interna */
+    margin: auto; /* Centra la griglia */
+    max-width: 1200px; /* Limita la larghezza massima della lista */
+    margin-top: 90px; /* spazio sopra per evitare la sovrapposizione */
+    margin-bottom: 200px;
+}
+
+
+.product-card {
+    background-color: #fff; /* Colore di sfondo bianco */
+    border: 1px solid #e1e1e1; /* Bordo grigio chiaro */
+    border-radius: 8px; /* Angoli arrotondati */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Ombra per profondità */
+    transition: transform 0.2s, box-shadow 0.2s; /* Transizione per gli effetti */
+    overflow: hidden; /* Nasconde eventuali elementi che escono dal bordo */
+    cursor: pointer; /* Cambia il cursore quando si passa sopra */
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Leggero sollevamento al passaggio del mouse */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Ombra più intensa al passaggio del mouse */
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3; /* Mantiene la proporzione 4:3 */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.bevande-card-img {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    margin: auto;
+    max-width: 1200px;
+    margin-top: 100px;
+}
+
+.bevande-card-img img {
+    height: 320px; /* Altezza specifica per bevande */
+    object-fit: cover;
+}
+
+.product-card h3 {
+    font-size: 18px; /* Dimensione del titolo */
+    margin: 10px; /* Margine */
+    color: #333; /* Colore del titolo */
+}
+
+.product-card p {
+    margin: 0 10px; /* Margine per la descrizione */
+    color: #555; /* Colore grigio scuro */
+}
+
+.product-card .price {
+    font-size: 16px; /* Dimensione del prezzo */
+    font-weight: bold; /* Grassetto */
+    color: #b12704; /* Colore rosso per il prezzo */
+    margin: 10px; /* Margine */
+}

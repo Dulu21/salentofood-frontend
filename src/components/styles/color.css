@@ -1,0 +1,41 @@
+:root {
+    --color1: #a8ff78; /* Verde brillante chiaro */
+    --color2: #8bff6d; /* Verde lime chiaro */
+    --color3: #6eff62; /* Verde chiaro */
+    --color4: #52ff58; /* Verde menta */
+    --color5: #36ff4d; /* Verde acido */
+    --color6: #2bff5a; /* Verde acqua chiaro */
+    --color7: #1eff67; /* Azzurro chiaro */
+    --color8: #16ff74; /* Azzurro menta */
+    --color9: #14ff81; /* Azzurro pallido */
+    --color10: #78ffd6; /* Azzurro chiaro */
+}
+
+/* Esempio di utilizzo della palette nei vari elementi */
+.color-background {
+    background-color: var(--color1); /* Usa il primo colore (verde brillante chiaro) */
+}
+
+.color-hover:hover {
+    background-color: var(--color10); /* Cambia colore su hover con l'azzurro chiaro */
+}
+
+.color-text {
+    color: var(--color3); /* Usa il terzo colore (verde chiaro) per il testo */
+}
+
+.color-border {
+    border: 2px solid var(--color7); /* Usa il settimo colore (azzurro chiaro) per il bordo */
+}
+
+.color-button {
+    background-color: var(--color5); /* Usa il quinto colore (verde acido) per il background dei bottoni */
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+.color-button:hover {
+    background-color: var(--color9); /* Cambia il colore del bottone al passaggio del mouse */
+}

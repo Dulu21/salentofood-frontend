@@ -1,0 +1,113 @@
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+  margin-top: 200px; 
+}
+
+/* Modulo */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Campi di input */
+.form-field {
+  border-radius: 0.5rem;
+  padding: 1rem;
+  width: 100%;
+  border: 1px solid #ccc;
+  background-color: #f4f4f4;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-field:focus {
+  border-color: #58bc82;
+  background-color: #fff;
+}
+
+/* Pulsante */
+button.form-field {
+  background-color: #58bc82;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  border-radius: 3rem;
+  transition: background-color 0.3s ease;
+}
+
+button.form-field:hover {
+  background-color: #34a06f;
+}
+
+/* Messaggi di successo ed errore */
+.success-message,
+.error-message {
+  text-align: center;
+  padding: 1rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.success-message {
+  color: #58bc82;
+  background-color: #eafaf2;
+}
+
+.error-message {
+  color: #d9534f;
+  background-color: #fcebe9;
+}
+
+/* Link di navigazione */
+.success-message a {
+  color: #58bc82;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.success-message a:hover {
+  text-decoration: underline;
+}
+
+/* Messaggio in fondo */
+.register-link {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: auto;
+  color: #707070;
+}
+
+.register-link p {
+  margin: 0;
+}
+
+.register-link a {
+  color: #58bc82;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}

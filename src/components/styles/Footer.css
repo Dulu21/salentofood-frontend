@@ -1,0 +1,62 @@
+/* src/components/Footer.css */
+
+.footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Sfondo semi-trasparente */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.footer .footer-content {
+    margin-bottom: 20px;
+}
+
+.footer .footer-content ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer .footer-content li {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.footer .footer-content li a {
+    color: black; /* Colore del testo nero */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer .footer-content li a:hover {
+    color: #2f7336; /* Verde per hover */
+}
+
+.footer .footer-bottom {
+    font-size: 12px;
+    color: #bbb;
+    margin-top: 20px;
+}
+
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 20px;
+    }
+
+    .footer .footer-content ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}

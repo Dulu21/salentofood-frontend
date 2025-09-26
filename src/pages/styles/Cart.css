@@ -1,0 +1,131 @@
+/* Stile per il carrello */
+.cart {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cart h1 {
+    font-size: 28px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Stile per la tabella del carrello */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #457b9d; /* Colore di sfondo per l'intestazione della tabella */
+    color: white;
+    font-size: 18px;
+}
+
+td {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Input per la quantità */
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+input[type="number"]:focus {
+    border-color: #457b9d;
+    outline: none;
+}
+
+/* Pulsante Rimuovi */
+button {
+    background: linear-gradient(to right, #457b9d, #2a9d8f); /* Colori che si abbinano alla tua navbar */
+    color: white; /* Testo bianco */
+    border: none; /* Rimuove il bordo */
+    border-radius: 5px; /* Angoli arrotondati */
+    padding: 12px 20px; /* Spaziatura interna */
+    font-size: 16px; /* Dimensione del testo */
+    cursor: pointer; /* Cambia il cursore quando sopra il bottone */
+    text-transform: uppercase; /* Testo in maiuscolo */
+    font-weight: bold; /* Testo in grassetto */
+    transition: all 0.3s ease; /* Transizione per effetti */
+}
+
+button:hover {
+    background: linear-gradient(to right, #2a9d8f, #457b9d); /* Inverti il gradiente al passaggio del mouse */
+    transform: translateY(-3px); /* Leggero sollevamento al passaggio del mouse */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Ombra per effetto hover */
+}
+
+button:focus {
+    outline: none;
+    box-shadow: 0 0 5px 2px rgba(72, 203, 145, 0.6);
+}
+
+button:active {
+    transform: translateY(1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Messaggio se il carrello è vuoto */
+.cart p {
+    font-size: 18px;
+    color: #666;
+    text-align: center;
+}
+
+/* Aggiungi un'ombra leggera alla tabella */
+table tbody tr {
+    transition: all 0.3s ease;
+}
+
+table tbody tr:hover {
+    background-color: #f7f7f7;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Miglioramento dei bordi della tabella */
+table th, table td {
+    border: none;
+}
+
+table td {
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* Responsività */
+@media (max-width: 768px) {
+    .cart {
+        padding: 10px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+
+    input[type="number"] {
+        width: 50px;
+    }
+}

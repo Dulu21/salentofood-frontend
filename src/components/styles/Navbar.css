@@ -1,0 +1,256 @@
+/* Contenitore principale della navbar */
+/* Navbar */
+/* Navbar */
+.header-navbar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+
+    background: #F5DEB3;
+    /* Tonalità sabbia chiara */
+    background: -webkit-linear-gradient(to right, #F5E6CA, #F0DAB5);
+    /* Gradient da crema a sabbia */
+    background: linear-gradient(to right, #F5E6CA, #F0DAB5);
+    color: #2F7336;
+    /* Testo in verde per mantenere un richiamo alla natura */
+    border-bottom: 2px solid #AA3A38;
+    /* Bordo sottile per un tocco di eleganza */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    padding: 10px 0;
+    z-index: 1000;
+
+}
+
+/* Layout principale della navbar */
+.Navbar {
+    width: 90%;
+    height: 50px;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 10px 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    background-color: transparent;
+    padding: 0;
+    /* Rimuovi il padding */
+    margin: 0;
+    /* Rimuovi il margine */
+    transition: max-height 0.3s ease;
+    overflow: hidden;
+}
+
+.hello {
+    color: black;
+    /* Colore del testo */
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.5rem;
+    /* Dimensione del testo */
+    text-align: center;
+    /* Allinea il testo al centro */
+    font-weight: normal;
+    /* Peso normale del testo */
+    margin: 10px;
+    /* Margine intorno alla scritta */
+    line-height: 1.5;
+    /* Altezza della riga per una buona leggibilità */
+}
+
+.register {
+    margin-right: 10px;
+}
+
+.logout-button {
+    background: linear-gradient(to right, #457b9d, #2a9d8f); /* Colori che si abbinano alla tua navbar */
+    color: white; /* Testo bianco */
+    border: none; /* Rimuove il bordo */
+    border-radius: 5px; /* Angoli arrotondati */
+    padding: 12px 20px; /* Spaziatura interna */
+    font-size: 16px; /* Dimensione del testo */
+    cursor: pointer; /* Cambia il cursore quando sopra il bottone */
+    text-transform: uppercase; /* Testo in maiuscolo */
+    font-weight: bold; /* Testo in grassetto */
+    transition: all 0.3s ease; /* Transizione per effetti */
+}
+
+.logout-button:hover {
+    background: linear-gradient(to right, #2a9d8f, #457b9d); /* Inverti il gradiente al passaggio del mouse */
+    transform: translateY(-3px); /* Leggero sollevamento al passaggio del mouse */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Ombra per effetto hover */
+}
+
+
+
+.navbar.open {
+    max-height: 300px;
+}
+
+/* Bottone del logo */
+.nav-logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+    margin-top: 50px;
+    margin-left: -130px;
+}
+
+/* Sezione degli elementi della navbar */
+.nav-items {
+    list-style: none;
+    /* Rimuovi il simbolo dei punti */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    /* Spaziatura tra bottoni */
+    padding: 0;
+    /* Rimuovi padding interno */
+    margin: 0;
+    /* Rimuovi margini esterni */
+}
+
+/* Link e bottoni della navbar */
+.nav-items a {
+    background-color: transparent;
+    /* Verde */
+    color: black;
+    padding: 10px 15px;
+    /* Mantieni il padding interno del bottone */
+    border-radius: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+    font-size: 1.5rem;
+    text-align: center;
+    margin: 0;
+    /* Rimuovi margine extra */
+    transition: background-color 0.3s ease;
+}
+
+.nav-logo {
+    height: 200px; /* Imposta l'altezza del logo */
+    width: 200px; /* Mantieni le proporzioni originali */
+    padding: 0 10px; /* Spazio per non far toccare il bordo */
+    cursor: pointer; /* Aggiungi il puntatore per far capire che è cliccabile */
+}
+
+.nav-items a:hover {
+    background-color: beige;
+    /* Verde scuro */
+}
+
+/* Per assicurarsi che anche i li siano senza margini */
+.nav-items li {
+    padding: 0;
+    /* Rimuovi padding interno */
+    margin: -1;
+    /* Rimuovi margini esterni */
+}
+
+/* Dropdown menu */
+.nav-items select {
+    padding: 8px;
+    border: none;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    background-color: transparent;
+    color: black;
+    cursor: pointer;
+    text-align: center;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    max-width: 500px;
+    /* Larghezza massima della barra di ricerca */
+    width: 100%;
+    margin: 0 auto;
+    /* Centra la barra di ricerca */
+    border-radius: 25px;
+    background-color: #E3E6D8;
+    /* Colore chiaro con sfumature di verde muschio */
+    padding: 5px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-container input[type="text"] {
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 25px;
+    width: 100%;
+    background-color: transparent;
+}
+
+/* Stile del placeholder nella ricerca */
+.search-container input[type="text"]::placeholder {
+    color: #8A9A5B;
+    /* Verde muschio */
+    font-size: 16px;
+}
+
+.search-button {
+    background: linear-gradient(to right, #457b9d, #2a9d8f); /* Colori che si abbinano alla tua navbar */
+    border: none; /* Rimuove il bordo */
+    border-radius: 5px; /* Angoli arrotondati */
+    padding: 6px 10px; /* Spaziatura interna */
+    cursor: pointer; /* Cambia il cursore quando sopra il bottone */
+    text-transform: uppercase; /* Testo in maiuscolo */
+    font-weight: bold; /* Testo in grassetto */
+    transition: all 0.3s ease; /* Transizione per effetti */
+}
+
+.search-button:hover {
+    background: linear-gradient(to right, #2a9d8f, #457b9d); /* Inverti il gradiente al passaggio del mouse */
+    transform: translateY(-3px); /* Leggero sollevamento al passaggio del mouse */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Ombra per effetto hover */
+}
+
+.search-container input[type="text"]:focus {
+    border: none;
+    outline: none;
+}
+
+.nav-items select option {
+    background-color: #ffffff;
+    color: #333;
+}
+
+.nav-items select:focus {
+    outline: none;
+
+}
+
+
+
+/* Icona del carrello */
+.cart-icon {
+    font-size: 2.5rem;
+    margin-left: 20px;
+}
+
+/* Layout responsivo */
+@media (min-width: 768px) {
+    .nav-items {
+        flex-direction: row;
+        gap: 20px;
+    }
+}

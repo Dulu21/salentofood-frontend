@@ -1,0 +1,40 @@
+/* Home.css */
+
+.home-header {
+    color: white; /* Colore del testo per contrastare con lo sfondo */
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.home-header h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.home-header p {
+    color: black;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.featured-products {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.featured-products h2 {
+    font-size: 36px;
+    color: #2E8B57; /* Verde muschio */
+    margin-bottom: 20px;
+}
+
+/* Stile per margini e padding generali */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; 
+}
+
+.categories-container {
+    margin-bottom: 40px; /* Aggiunge spazio sotto le categorie */
+}

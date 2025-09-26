@@ -1,0 +1,43 @@
+.dashboard-container {
+  padding: 20px;
+  text-align: center;
+  background-color: #f4f4f4;
+}
+
+.admin-nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.admin-nav ul li {
+  display: inline;
+  margin-right: 15px;
+}
+
+.admin-nav ul li a {
+  text-decoration: none;
+  color: #8A9A5B;
+  padding: 10px 15px; /* Aggiunge padding per rendere il contorno più visibile */
+  background-color: #E3E6D8;
+  border: 2px solid #8A9A5B; /* Aggiunge un contorno blu ai bottoni */
+  border-radius: 5px; /* Arrotonda leggermente gli angoli */
+  transition: background-color 0.3s ease, color 0.3s ease; /* Transizione per un effetto di hover più fluido */
+}
+
+.admin-nav ul li a:hover {
+  background-color: #8A9A5B; /* Cambia lo sfondo al passaggio del mouse */
+  color: #fff; /* Cambia il colore del testo al passaggio del mouse */
+}
+
+
+.section-container {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+h1, h2 {
+  color: #333;
+}

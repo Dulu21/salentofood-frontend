@@ -1,0 +1,176 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px 0 0 0; /* Aggiungi padding-top per spostare il contenuto */
+    padding-top: 18%; /* Distanza dal top per evitare sovrapposizione */
+    background-size: cover; /* Adatta l'immagine per coprire l'intero sfondo */
+    background-attachment: fixed; /* Mantiene l'immagine fissa durante lo scorrimento */
+    background-position: center center; /* Posiziona l'immagine al centro */
+    background-repeat: no-repeat; /* Evita che l'immagine si ripeta */
+}
+
+
+/* Sfondo sfocato */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.milenasala.it/wp-content/uploads/2021/07/idyllic-shot-of-rock-formation-in-sea-at-salento-against-sky-611458547-5bdb6e3cc9e77c0026d4409b.jpg') no-repeat center center fixed;
+    background-size: cover;
+    filter: blur(8px); /* Sfocatura applicata solo allo sfondo */
+    z-index: -1; /* Assicura che lo sfondo rimanga dietro al contenuto */
+    opacity: 0.8; /* Leggera trasparenza per migliorare leggibilità */
+    margin-top: 10%;
+}
+
+/* Contenitore principale per il contenuto */
+.container {
+    position: relative;
+    z-index: 1; /* Porta il contenuto in primo piano */
+    padding: 20px;
+    margin-top: 80px; /* Distanza dalla navbar (modifica in base all'altezza della navbar) */
+}
+
+/* Container for product details */
+/* Container for product details */
+.product-details {
+    display: flex; /* Mantieni un layout flex */
+    flex-direction: row; /* Immagine a sinistra, info a destra */
+    max-width: 1200px;
+    margin: auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+/* Product Image */
+.product-image {
+    flex: 1;
+    padding: 10px;
+}
+
+.product-image img {
+    width: 100%;          /* Ensure the image takes the full width of the container */
+    max-width: 400px;    /* Set a maximum width for the image */
+    height: auto;        /* Maintain the aspect ratio */
+    border-radius: 8px;
+}
+
+/* Selezione quantità */
+/* Product Info */
+.product-info {
+    flex: 2;
+    padding: 10px;
+}
+
+.product-info h1 {
+    font-size: 24px;
+    margin: 0;
+    color: #333;
+}
+
+.product-info p {
+    font-size: 16px;
+    color: #555;
+}
+
+.product-info .price {
+    font-size: 22px;
+    color: #e63946;
+    margin: 10px 0;
+}
+
+.product-info .add-to-cart {
+    background-color: #457b9d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.product-info .add-to-cart:hover {
+    background-color: #2a9d8f;
+}
+
+.product-info label {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.product-info select {
+    width: 100px;
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.product-info select:focus {
+    border-color: #457b9d;
+    outline: none;
+    box-shadow: 0 0 5px rgba(72, 203, 145, 0.6);
+}
+
+/* Description and Additional Information */
+/* Descrizione del prodotto */
+.product-description {
+    margin-top: 20px;
+    padding: 10px;
+    border-top: 1px solid #ccc;
+}
+
+.product-description h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #333;
+}
+
+.product-description p {
+    font-size: 16px;
+    color: #444;
+}
+
+.add-to-cart-button {
+    background: linear-gradient(to right, #457b9d, #2a9d8f);
+    color: white; /* Testo bianco */
+    border: none; /* Rimuove il bordo */
+    border-radius: 5px; /* Angoli arrotondati */
+    padding: 12px 20px; /* Spaziatura interna */
+    font-size: 16px; /* Dimensione del testo */
+    cursor: pointer; /* Cambia il cursore quando sopra il bottone */
+    text-transform: uppercase; /* Testo in maiuscolo */
+    font-weight: bold; /* Testo in grassetto */
+    transition: all 0.3s ease; /* Transizione per effetti */
+}
+
+.add-to-cart-button:hover {
+    background: linear-gradient(to right, #2a9d8f, #457b9d); /* Inverti il gradiente al passaggio del mouse */
+    transform: translateY(-3px); /* Leggero sollevamento al passaggio del mouse */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Ombra per effetto hover */
+}
+
+.add-to-cart-button:focus {
+    outline: none; /* Rimuove il bordo blu su focus */
+    box-shadow: 0 0 5px 2px rgba(72, 203, 145, 0.6); /* Aggiunge un effetto di focus */
+}
+
+.add-to-cart-button:active {
+    transform: translateY(1px); /* Effetto clic, il bottone va giù */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ombra più leggera */
+}
+
+
